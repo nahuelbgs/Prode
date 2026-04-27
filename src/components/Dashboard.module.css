@@ -1,0 +1,194 @@
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 4rem;
+}
+
+.heading {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+}
+
+/* ── Stats grid ──────────────────────── */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.statCard {
+  background: #1c1c1e;
+  border-radius: 12px;
+  padding: 1rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+
+.cardHighlight {
+  background: linear-gradient(145deg, #1e1c0a, #221e0c);
+  border: 1px solid rgba(240, 192, 0, 0.2);
+  box-shadow: 0 2px 20px rgba(240, 192, 0, 0.07);
+}
+
+.cardGreen  { border: 1px solid rgba(34, 197, 94, 0.2); }
+.cardYellow { border: 1px solid rgba(240, 192, 0, 0.2); }
+.cardRed    { border: 1px solid rgba(200, 16, 46, 0.2); }
+.cardBlue   { border: 1px solid rgba(56, 82, 245, 0.2); }
+
+.statValue {
+  font-size: 2.1rem;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.cardHighlight .statValue { color: #F0C000; }
+.cardGreen .statValue  { color: #22c55e; }
+.cardYellow .statValue { color: #F0C000; }
+.cardRed .statValue    { color: #ff4060; }
+.cardBlue .statValue   { color: #6080ff; }
+
+.statSuffix { font-size: 1rem; font-weight: 700; margin-left: 0.1rem; }
+
+.statLabel {
+  font-size: 0.62rem;
+  color: #5a5a5a;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+/* ── Progress ────────────────────────── */
+.progressContainer { margin-bottom: 2rem; }
+
+.progressLabel {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.65rem;
+  color: #5a5a5a;
+  margin-bottom: 0.45rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.progressTrack {
+  height: 4px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #C8102E, #F0C000);
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+/* ── Table ───────────────────────────── */
+.tableWrapper {
+  background: #1c1c1e;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.35);
+}
+
+.tableTitle {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #5a5a5a;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 1rem 1.25rem 0.75rem;
+  margin: 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.table th {
+  padding: 0.55rem 1rem;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #5a5a5a;
+  font-weight: 700;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.table td {
+  padding: 0.7rem 1rem;
+  color: #9a9a9a;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.table tr:last-child td { border-bottom: none; }
+.table tbody tr:hover { background: rgba(255,255,255,0.02); }
+
+.rowExact td   { background: rgba(34, 197, 94, 0.04); }
+.rowPartial td { background: rgba(240, 192, 0, 0.03); }
+.rowWrong td   { background: rgba(200, 16, 46, 0.04); }
+
+.center { text-align: center !important; }
+
+.matchCell { display: flex; align-items: center; gap: 0.5rem; }
+
+.groupTag {
+  font-size: 0.58rem;
+  font-weight: 700;
+  color: #000;
+  background: #F0C000;
+  padding: 0.12rem 0.45rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.teams {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  color: #BFBFBF;
+  font-weight: 600;
+}
+
+.vs { color: #3a3a3a; font-size: 0.68rem; }
+
+.predScore { font-weight: 700; color: #e0e0e0; font-variant-numeric: tabular-nums; }
+.realScore { font-weight: 700; color: #5a5a5a; font-variant-numeric: tabular-nums; }
+.noResult  { color: #2a2a2a; }
+
+.badgeExact, .badgePartial, .badgeWrong, .badgePending {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.badgeExact   { background: rgba(34, 197, 94, 0.14); color: #22c55e; }
+.badgePartial { background: rgba(240, 192, 0, 0.12);  color: #F0C000; }
+.badgeWrong   { background: rgba(200, 16, 46, 0.12);  color: #ff4060; }
+.badgePending { background: rgba(255,255,255,0.05);   color: #5a5a5a; }
+
+.empty { padding: 2.5rem 1.25rem; color: #3a3a3a; font-size: 0.85rem; margin: 0; }
+
+@media (max-width: 600px) {
+  .statsGrid { grid-template-columns: repeat(3, 1fr); }
+  .table { font-size: 0.72rem; }
+  .table th, .table td { padding: 0.45rem 0.5rem; }
+}

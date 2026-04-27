@@ -1,0 +1,254 @@
+[
+  {
+    "id": "M001", "group": "A", "matchday": 1,
+    "teamA": { "name": "México", "flag": "🇲🇽", "code": "MEX" },
+    "teamB": { "name": "Polonia", "flag": "🇵🇱", "code": "POL" },
+    "date": "2026-06-11", "time": "18:00", "venue": "Estadio Azteca, CDMX",
+    "status": "played", "result": { "goalsA": 0, "goalsB": 0 }
+  },
+  {
+    "id": "M002", "group": "A", "matchday": 1,
+    "teamA": { "name": "Arabia Saudita", "flag": "🇸🇦", "code": "KSA" },
+    "teamB": { "name": "Canadá", "flag": "🇨🇦", "code": "CAN" },
+    "date": "2026-06-11", "time": "21:00", "venue": "BMO Field, Toronto",
+    "status": "played", "result": { "goalsA": 1, "goalsB": 2 }
+  },
+  {
+    "id": "M003", "group": "A", "matchday": 2,
+    "teamA": { "name": "México", "flag": "🇲🇽", "code": "MEX" },
+    "teamB": { "name": "Arabia Saudita", "flag": "🇸🇦", "code": "KSA" },
+    "date": "2026-06-15", "time": "18:00", "venue": "Estadio Azteca, CDMX",
+    "status": "played", "result": { "goalsA": 3, "goalsB": 1 }
+  },
+  {
+    "id": "M004", "group": "A", "matchday": 2,
+    "teamA": { "name": "Canadá", "flag": "🇨🇦", "code": "CAN" },
+    "teamB": { "name": "Polonia", "flag": "🇵🇱", "code": "POL" },
+    "date": "2026-06-15", "time": "21:00", "venue": "BC Place, Vancouver",
+    "status": "played", "result": { "goalsA": 2, "goalsB": 0 }
+  },
+  {
+    "id": "M005", "group": "A", "matchday": 3,
+    "teamA": { "name": "Canadá", "flag": "🇨🇦", "code": "CAN" },
+    "teamB": { "name": "México", "flag": "🇲🇽", "code": "MEX" },
+    "date": "2026-06-19", "time": "20:00", "venue": "BC Place, Vancouver",
+    "status": "played", "result": { "goalsA": 1, "goalsB": 0 }
+  },
+  {
+    "id": "M006", "group": "A", "matchday": 3,
+    "teamA": { "name": "Polonia", "flag": "🇵🇱", "code": "POL" },
+    "teamB": { "name": "Arabia Saudita", "flag": "🇸🇦", "code": "KSA" },
+    "date": "2026-06-19", "time": "20:00", "venue": "MetLife Stadium, NY",
+    "status": "played", "result": { "goalsA": 0, "goalsB": 0 }
+  },
+  {
+    "id": "M007", "group": "B", "matchday": 1,
+    "teamA": { "name": "Argentina", "flag": "🇦🇷", "code": "ARG" },
+    "teamB": { "name": "Marruecos", "flag": "🇲🇦", "code": "MAR" },
+    "date": "2026-06-12", "time": "15:00", "venue": "Rose Bowl, Los Angeles",
+    "status": "played", "result": { "goalsA": 2, "goalsB": 1 }
+  },
+  {
+    "id": "M008", "group": "B", "matchday": 1,
+    "teamA": { "name": "Portugal", "flag": "🇵🇹", "code": "POR" },
+    "teamB": { "name": "Senegal", "flag": "🇸🇳", "code": "SEN" },
+    "date": "2026-06-12", "time": "18:00", "venue": "SoFi Stadium, Los Angeles",
+    "status": "played", "result": { "goalsA": 2, "goalsB": 0 }
+  },
+  {
+    "id": "M009", "group": "B", "matchday": 2,
+    "teamA": { "name": "Argentina", "flag": "🇦🇷", "code": "ARG" },
+    "teamB": { "name": "Portugal", "flag": "🇵🇹", "code": "POR" },
+    "date": "2026-06-16", "time": "21:00", "venue": "Rose Bowl, Los Angeles",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M010", "group": "B", "matchday": 2,
+    "teamA": { "name": "Senegal", "flag": "🇸🇳", "code": "SEN" },
+    "teamB": { "name": "Marruecos", "flag": "🇲🇦", "code": "MAR" },
+    "date": "2026-06-16", "time": "18:00", "venue": "Levi's Stadium, San Francisco",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M011", "group": "B", "matchday": 3,
+    "teamA": { "name": "Portugal", "flag": "🇵🇹", "code": "POR" },
+    "teamB": { "name": "Marruecos", "flag": "🇲🇦", "code": "MAR" },
+    "date": "2026-06-20", "time": "20:00", "venue": "SoFi Stadium, Los Angeles",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M012", "group": "B", "matchday": 3,
+    "teamA": { "name": "Senegal", "flag": "🇸🇳", "code": "SEN" },
+    "teamB": { "name": "Argentina", "flag": "🇦🇷", "code": "ARG" },
+    "date": "2026-06-20", "time": "20:00", "venue": "MetLife Stadium, NY",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M013", "group": "C", "matchday": 1,
+    "teamA": { "name": "Brasil", "flag": "🇧🇷", "code": "BRA" },
+    "teamB": { "name": "Japón", "flag": "🇯🇵", "code": "JPN" },
+    "date": "2026-06-13", "time": "18:00", "venue": "AT&T Stadium, Dallas",
+    "status": "played", "result": { "goalsA": 4, "goalsB": 1 }
+  },
+  {
+    "id": "M014", "group": "C", "matchday": 1,
+    "teamA": { "name": "Francia", "flag": "🇫🇷", "code": "FRA" },
+    "teamB": { "name": "Nigeria", "flag": "🇳🇬", "code": "NGA" },
+    "date": "2026-06-13", "time": "21:00", "venue": "NRG Stadium, Houston",
+    "status": "played", "result": { "goalsA": 1, "goalsB": 1 }
+  },
+  {
+    "id": "M015", "group": "C", "matchday": 2,
+    "teamA": { "name": "Brasil", "flag": "🇧🇷", "code": "BRA" },
+    "teamB": { "name": "Francia", "flag": "🇫🇷", "code": "FRA" },
+    "date": "2026-06-17", "time": "21:00", "venue": "AT&T Stadium, Dallas",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M016", "group": "C", "matchday": 2,
+    "teamA": { "name": "Nigeria", "flag": "🇳🇬", "code": "NGA" },
+    "teamB": { "name": "Japón", "flag": "🇯🇵", "code": "JPN" },
+    "date": "2026-06-17", "time": "18:00", "venue": "Estadio Akron, Guadalajara",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M017", "group": "C", "matchday": 3,
+    "teamA": { "name": "Francia", "flag": "🇫🇷", "code": "FRA" },
+    "teamB": { "name": "Japón", "flag": "🇯🇵", "code": "JPN" },
+    "date": "2026-06-21", "time": "20:00", "venue": "NRG Stadium, Houston",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M018", "group": "C", "matchday": 3,
+    "teamA": { "name": "Nigeria", "flag": "🇳🇬", "code": "NGA" },
+    "teamB": { "name": "Brasil", "flag": "🇧🇷", "code": "BRA" },
+    "date": "2026-06-21", "time": "20:00", "venue": "AT&T Stadium, Dallas",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M019", "group": "D", "matchday": 1,
+    "teamA": { "name": "Alemania", "flag": "🇩🇪", "code": "GER" },
+    "teamB": { "name": "Colombia", "flag": "🇨🇴", "code": "COL" },
+    "date": "2026-06-14", "time": "15:00", "venue": "Arrowhead Stadium, Kansas City",
+    "status": "played", "result": { "goalsA": 2, "goalsB": 2 }
+  },
+  {
+    "id": "M020", "group": "D", "matchday": 1,
+    "teamA": { "name": "España", "flag": "🇪🇸", "code": "ESP" },
+    "teamB": { "name": "Corea del Sur", "flag": "🇰🇷", "code": "KOR" },
+    "date": "2026-06-14", "time": "18:00", "venue": "Gillette Stadium, Boston",
+    "status": "played", "result": { "goalsA": 3, "goalsB": 0 }
+  },
+  {
+    "id": "M021", "group": "D", "matchday": 2,
+    "teamA": { "name": "Alemania", "flag": "🇩🇪", "code": "GER" },
+    "teamB": { "name": "España", "flag": "🇪🇸", "code": "ESP" },
+    "date": "2026-06-18", "time": "21:00", "venue": "MetLife Stadium, NY",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M022", "group": "D", "matchday": 2,
+    "teamA": { "name": "Corea del Sur", "flag": "🇰🇷", "code": "KOR" },
+    "teamB": { "name": "Colombia", "flag": "🇨🇴", "code": "COL" },
+    "date": "2026-06-18", "time": "18:00", "venue": "Arrowhead Stadium, Kansas City",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M023", "group": "D", "matchday": 3,
+    "teamA": { "name": "España", "flag": "🇪🇸", "code": "ESP" },
+    "teamB": { "name": "Colombia", "flag": "🇨🇴", "code": "COL" },
+    "date": "2026-06-22", "time": "20:00", "venue": "Gillette Stadium, Boston",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M024", "group": "D", "matchday": 3,
+    "teamA": { "name": "Corea del Sur", "flag": "🇰🇷", "code": "KOR" },
+    "teamB": { "name": "Alemania", "flag": "🇩🇪", "code": "GER" },
+    "date": "2026-06-22", "time": "20:00", "venue": "Arrowhead Stadium, Kansas City",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M025", "group": "E", "matchday": 1,
+    "teamA": { "name": "Inglaterra", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "code": "ENG" },
+    "teamB": { "name": "Uruguay", "flag": "🇺🇾", "code": "URU" },
+    "date": "2026-06-15", "time": "15:00", "venue": "Lincoln Financial Field, Filadelfia",
+    "status": "played", "result": { "goalsA": 1, "goalsB": 0 }
+  },
+  {
+    "id": "M026", "group": "E", "matchday": 1,
+    "teamA": { "name": "Países Bajos", "flag": "🇳🇱", "code": "NED" },
+    "teamB": { "name": "Ecuador", "flag": "🇪🇨", "code": "ECU" },
+    "date": "2026-06-15", "time": "21:00", "venue": "Estadio BBVA, Monterrey",
+    "status": "played", "result": { "goalsA": 2, "goalsB": 1 }
+  },
+  {
+    "id": "M027", "group": "E", "matchday": 2,
+    "teamA": { "name": "Inglaterra", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "code": "ENG" },
+    "teamB": { "name": "Países Bajos", "flag": "🇳🇱", "code": "NED" },
+    "date": "2026-06-19", "time": "21:00", "venue": "Lincoln Financial Field, Filadelfia",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M028", "group": "E", "matchday": 2,
+    "teamA": { "name": "Ecuador", "flag": "🇪🇨", "code": "ECU" },
+    "teamB": { "name": "Uruguay", "flag": "🇺🇾", "code": "URU" },
+    "date": "2026-06-19", "time": "18:00", "venue": "Estadio BBVA, Monterrey",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M029", "group": "E", "matchday": 3,
+    "teamA": { "name": "Países Bajos", "flag": "🇳🇱", "code": "NED" },
+    "teamB": { "name": "Uruguay", "flag": "🇺🇾", "code": "URU" },
+    "date": "2026-06-23", "time": "20:00", "venue": "Estadio BBVA, Monterrey",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M030", "group": "E", "matchday": 3,
+    "teamA": { "name": "Ecuador", "flag": "🇪🇨", "code": "ECU" },
+    "teamB": { "name": "Inglaterra", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "code": "ENG" },
+    "date": "2026-06-23", "time": "20:00", "venue": "Lincoln Financial Field, Filadelfia",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M031", "group": "F", "matchday": 1,
+    "teamA": { "name": "USA", "flag": "🇺🇸", "code": "USA" },
+    "teamB": { "name": "Bélgica", "flag": "🇧🇪", "code": "BEL" },
+    "date": "2026-06-16", "time": "20:00", "venue": "MetLife Stadium, NY",
+    "status": "played", "result": { "goalsA": 1, "goalsB": 1 }
+  },
+  {
+    "id": "M032", "group": "F", "matchday": 1,
+    "teamA": { "name": "Italia", "flag": "🇮🇹", "code": "ITA" },
+    "teamB": { "name": "Ghana", "flag": "🇬🇭", "code": "GHA" },
+    "date": "2026-06-16", "time": "15:00", "venue": "Rose Bowl, Los Angeles",
+    "status": "played", "result": { "goalsA": 2, "goalsB": 0 }
+  },
+  {
+    "id": "M033", "group": "F", "matchday": 2,
+    "teamA": { "name": "USA", "flag": "🇺🇸", "code": "USA" },
+    "teamB": { "name": "Italia", "flag": "🇮🇹", "code": "ITA" },
+    "date": "2026-06-20", "time": "21:00", "venue": "MetLife Stadium, NY",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M034", "group": "F", "matchday": 2,
+    "teamA": { "name": "Ghana", "flag": "🇬🇭", "code": "GHA" },
+    "teamB": { "name": "Bélgica", "flag": "🇧🇪", "code": "BEL" },
+    "date": "2026-06-20", "time": "18:00", "venue": "Rose Bowl, Los Angeles",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M035", "group": "F", "matchday": 3,
+    "teamA": { "name": "Italia", "flag": "🇮🇹", "code": "ITA" },
+    "teamB": { "name": "Bélgica", "flag": "🇧🇪", "code": "BEL" },
+    "date": "2026-06-24", "time": "20:00", "venue": "Rose Bowl, Los Angeles",
+    "status": "pending", "result": null
+  },
+  {
+    "id": "M036", "group": "F", "matchday": 3,
+    "teamA": { "name": "Ghana", "flag": "🇬🇭", "code": "GHA" },
+    "teamB": { "name": "USA", "flag": "🇺🇸", "code": "USA" },
+    "date": "2026-06-24", "time": "20:00", "venue": "MetLife Stadium, NY",
+    "status": "pending", "result": null
+  }
+]

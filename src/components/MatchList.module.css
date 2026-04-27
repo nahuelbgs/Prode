@@ -1,0 +1,76 @@
+.section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 4rem;
+}
+
+/* ── Filter controls ─────────────────── */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.filterRow, .groupRow {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.filterBtn, .groupBtn {
+  font-family: inherit;
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 0.32rem 0.9rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: #BFBFBF;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition:
+    background-color 0.22s ease,
+    color 0.2s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease,
+    transform 0.15s ease;
+}
+
+.filterBtn:hover, .groupBtn:hover {
+  color: #BFBFBF;
+  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.activeFilter, .activeGroup {
+  background: #3852F5 !important;
+  border-color: #3852F5 !important;
+  color: #ffffff !important;
+  box-shadow: 0 3px 14px rgba(56, 82, 245, 0.38);
+  animation: btnPop 0.22s ease forwards;
+}
+
+@keyframes btnPop {
+  0%   { transform: scale(0.88); }
+  60%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+/* ── Grid ────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.empty {
+  text-align: center;
+  padding: 5rem 0;
+  color: #3a3a3a;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
+}
